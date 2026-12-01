@@ -1,0 +1,23 @@
+# ninja log v5
+508	713	8177841977099120	D:/UnityAndroidWeb/Pong2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6e5w155a/obj/arm64-v8a/libswappywrapper.so	6f2311f309323134
+0	1979	8177841989915576	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a6c6563126da2ae3
+81	507	8177841975299370	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	4d5d29e20d0925b5
+49	1575	8177841985926191	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	fdf7988f0674a0b8
+31	1604	8177841986190114	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3d43c169467fb8cc
+21	1710	8177841987239826	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	fc1cd2cfb363d63e
+60	1619	8177841986389835	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1b530a5d8e7f9fb5
+71	1820	8177841988357881	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	894ff2a5a3ba888b
+11	1652	8177841986669656	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	8d14b6a4a5e15c29
+40	1866	8177841988808556	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	1e50a7142d60df88
+1979	2105	8177841991231346	D:/UnityAndroidWeb/Pong2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6e5w155a/obj/arm64-v8a/libgame.so	1e4967adcf1968cc
+105	905	8177869228931334	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	4d5d29e20d0925b5
+905	1209	8177869231858610	D:/UnityAndroidWeb/Pong2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6e5w155a/obj/arm64-v8a/libswappywrapper.so	6f2311f309323134
+85	8788	8177869307857795	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	fdf7988f0674a0b8
+46	8835	8177869308284076	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3d43c169467fb8cc
+31	8850	8177869308421629	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	8d14b6a4a5e15c29
+74	8851	8177869308488148	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1b530a5d8e7f9fb5
+39	8888	8177869308784147	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	fc1cd2cfb363d63e
+94	9086	8177869310778360	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	1e50a7142d60df88
+59	9149	8177869311394144	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	894ff2a5a3ba888b
+17	9154	8177869311439298	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a6c6563126da2ae3
+9154	9300	8177869312929580	D:/UnityAndroidWeb/Pong2D/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6e5w155a/obj/arm64-v8a/libgame.so	1e4967adcf1968cc
